@@ -104,7 +104,7 @@ export default function CambiosYDevoluciones() {
                 href="mailto:soporte@jojobabelmar.com"
                 className="text-belmar-olive underline"
               >
-                soporte@jojobabelmarbelmar.com
+                soporte@jojobabelmar.com
               </a>{" "}
               indicando tu número de pedido, nombre completo y motivo del cambio
               o devolución. Nuestro equipo responderá dentro de 24 a 48 horas
