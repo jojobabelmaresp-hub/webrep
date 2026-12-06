@@ -1,7 +1,7 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"main": ".open-next/worker.js",
-	"name": "jojobabelmar",
+	"name": "webrep",
 	"compatibility_date": "2026-11-25",
 	"compatibility_flags": [
 		"nodejs_compat",
